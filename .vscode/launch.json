@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SFP+ Validator: Debug (LB9)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/device_validator.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

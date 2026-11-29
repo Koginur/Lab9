@@ -1,0 +1,37 @@
+# Python байткод і кеш
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Локальні віртуальні середовища
+.venv/
+venv/
+env/
+ENV/
+
+# Кеш інструментів тестування та лінтерів
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Логи та тимчасові файли
+*.log
+*.tmp
+*.bak
+
+# Тимчасові файли Microsoft Word / LibreOffice (щоб не завантажити сміття при роботі зі звітом)
+~$*.docx
+~$*.doc
+.~lock.*
+
+# VS Code: ігнорувати все, крім launch.json (бо він потрібен за структурою ЛБ9)
+.vscode/*
+!.vscode/launch.json
+
+# Системні файли ОС
+.DS_Store
+Thumbs.db
